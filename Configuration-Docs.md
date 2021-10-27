@@ -87,7 +87,7 @@ Add as many command buttons as you want. The name for each button (`Extra One`, 
 ## Scoreboard:
 
 ### `Refresh-rate` :
-*Default:* `"7"`  
+*Default:* `7`  
 - This will renew the scoreboard in x amount of seconds.
 
 - `Lines` You can have up to 16 lines of messages, Scoreboard can work with placeholders see [papi](https://www.spigotmc.org/resources/placeholderapi.6245/)
